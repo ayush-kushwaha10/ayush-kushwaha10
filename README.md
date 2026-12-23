@@ -118,3 +118,117 @@ A Python project concept focused on understanding streetlight outage patterns.
 ⭐ Thanks for visiting my profile!
 
 </div>
+
+---
+
+# 🌐 My Portfolio & Projects
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+My+Digital+Space;Python+Developer+%7C+Data+Analytics;AI+%26+ML+Enthusiast;Learning+Today.+Building+Tomorrow." />
+</p>
+
+<p align="center">
+  I am an aspiring Data Analyst and Python & AI/ML Enthusiast.
+  I enjoy learning new technologies and building real-world projects.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ayush-kushwaha10">
+    <img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:ayushk3531@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+# 🚀 My Featured Projects
+
+## 💡 Streetlight Outage Analysis System
+
+A Python and Streamlit-based application designed to analyze streetlight outages and help prioritize maintenance.
+
+**Features:**
+- 📊 Interactive Control Room Dashboard
+- 🗺️ Streetlight Outage Map
+- ⚠️ Rule-Based Risk Prediction
+- 🔍 Search and Filter Records
+- 🛠️ Maintenance Priority Management
+- 📁 CSV, JSON and TXT Reports
+
+**Tech Stack:**
+
+`Python` `Streamlit` `Pandas` `Plotly` `JSON`
+
+<p>
+  <a href="https://github.com/ayush-kushwaha10">
+    <img src="https://img.shields.io/badge/View-GitHub_Projects-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🍃 FreshSave India – Food Waste Rescue Planner
+
+A project concept focused on reducing food waste by recording surplus food, tracking expiry times, and prioritizing food distribution to potential recipient groups.
+
+**Tech Stack:** `Python` `Streamlit` `GitHub`
+
+---
+
+# 💻 Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,github,git,vscode,html,css" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Fundamentals-blue?style=flat-square&logo=python" />
+  <img src="https://img.shields.io/badge/Data-Analytics-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI-Machine_Learning-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Streamlit-App_Development-red?style=flat-square&logo=streamlit" />
+</p>
+
+---
+
+# 📚 Currently Learning
+
+- Python Programming
+- Data Analytics
+- Machine Learning
+- Artificial Intelligence
+- Data Visualization
+- Real-World Project Development
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayush-kushwaha10&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ayush-kushwaha10&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush-kushwaha10&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 📬 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/ayush-kushwaha10">
+    <img src="https://img.shields.io/badge/GitHub-ayush--kushwaha10-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:ayushk3531@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-ayushk3531%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Learning Today. Building Tomorrow. 🚀</b>
+</p>
+
+---
