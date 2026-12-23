@@ -232,3 +232,40 @@ A project concept focused on reducing food waste by recording surplus food, trac
 </p>
 
 ---
+
+---
+
+# 🌐 My Personal Portfolio Website
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PORTFOLIO-PERSONAL_WEBSITE-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</p>
+
+<p align="center">
+  Welcome to my personal portfolio! Explore my introduction, technical skills, projects, learning journey and achievements in one place.
+</p>
+
+<p align="center">
+  <a href="https://ayush-kushwaha10.github.io/ayush-kushwaha10/">
+    <img src="https://img.shields.io/badge/🚀_VISIT_MY_PORTFOLIO-Open_Website-2563EB?style=for-the-badge" />
+  </a>
+</p>
+
+### ✨ What's Inside My Portfolio?
+
+- 👨‍💻 About Me
+- 🛠️ Technical Skills
+- 🚀 Featured Projects
+- 💡 Streetlight Outage Analysis System
+- 📚 My Learning Journey
+- 📬 Contact Information
+
+**Built With:** HTML, CSS & JavaScript
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my GitHub profile!</b>
+  <br>
+  ⭐ Feel free to explore my projects.
+</p>
