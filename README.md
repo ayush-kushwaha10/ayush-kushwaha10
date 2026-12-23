@@ -1,15 +1,16 @@
+ 
 
 <div align="center">
 
-# Hi, I'm Ayush Kushwaha 👋
+# 👋 Hi, I'm Ayush Kushwaha
 
-### Python Developer | AI & ML Enthusiast
+### 🐍 Python Developer | 🤖 AI & ML Enthusiast
 
-I'm a student passionate about Artificial Intelligence, Python and technology.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Python+Developer+in+Progress;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Real+World+Projects" />
 
-I love learning new technologies and exploring how AI can solve real-world problems.
-
-![Profile Views](https://komarev.com/ghpvc/?username=ayush-kushwaha10&color=blueviolet&style=flat)
+<p>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blueviolet&style=flat-square" />
+</p>
 
 </div>
 
@@ -21,16 +22,19 @@ I love learning new technologies and exploring how AI can solve real-world probl
 - 🐍 Learning Python Programming
 - 🤖 Interested in Artificial Intelligence
 - 🧠 Exploring Machine Learning
-- 💻 Working on my coding skills
+- 💡 Passionate about solving real-world problems
 - 🚀 Building my journey in technology
+- 🎯 Focused on improving my coding and problem-solving skills
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,html,css" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,html,css,streamlit" />
+
+</div>
 
 ---
 
@@ -40,6 +44,7 @@ I love learning new technologies and exploring how AI can solve real-world probl
 - Object-Oriented Programming
 - Artificial Intelligence
 - Machine Learning
+- Data Structures
 - Problem Solving
 
 ---
@@ -48,28 +53,68 @@ I love learning new technologies and exploring how AI can solve real-world probl
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ayush-kushwaha10&show_icons=true&theme=tokyonight" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayush-kushwaha10&theme=tokyonight" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🎯 My Goal
+## 🔥 GitHub Contribution Streak
 
-To become a skilled AI developer and build innovative projects that solve real-world problems.
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🚀 My Projects
+
+<div align="center">
+
+### 🍎 FreshSave India
+**Food Waste Rescue Planner**
+
+A project concept designed to help record surplus food, track expiry times and prioritize food distribution.
+
+### 💡 Streetlight Outage Pattern
+**Infrastructure & Urban Systems**
+
+A Python project concept focused on understanding streetlight outage patterns.
+
+</div>
+
+---
+
+## 🎯 My Goals
+
+- Become a skilled Python Developer.
+- Build real-world projects.
+- Learn AI and Machine Learning.
+- Contribute to Open Source.
+- Improve my problem-solving skills.
 
 ---
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/ayush-kushwaha10
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
 
 <div align="center">
 
-### Thanks for visiting my profile! 😊
+### 💻 "Learning Today, Building Tomorrow."
 
-**Keep Learning | Keep Building | Keep Growing 🚀**
+⭐ Thanks for visiting my profile!
 
 </div>
